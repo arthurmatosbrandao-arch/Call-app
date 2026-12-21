@@ -1,0 +1,5 @@
+APP DA CALL
+1. Troque o link da call em MainActivity.kt quando o cloudflared gerar um novo.
+2. Para gerar o APK sem PC: suba esta pasta num repositorio no GitHub, va em Actions > Build APK > Run workflow, baixe o app-debug.apk no final.
+3. Instale o APK nos dois celulares (permita instalar de fontes desconhecidas).
+4. Abra o app, permita microfone e notificacoes. A notificacao 'Call em andamento' e o que mantem a call viva fora do app.
